@@ -1,2 +1,6 @@
 /pdfs
 /extracted/*
+venv/
+__pycache__/
+*.pyc
+.env
